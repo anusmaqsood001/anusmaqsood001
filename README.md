@@ -284,15 +284,6 @@ Conversational AI assistant built using Large Language Models with context-aware
 
 ---
 
-# Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anusmaqsood001&bg_color=0d1117&color=00E676&line=00E676&point=7CFFB2&area=true&hide_border=true"/>
-
-</div>
-
----
 
 # GitHub Profile Summary
 
